@@ -1,0 +1,14 @@
+h1{ 
+    text-align: center;
+    font-family: monospace;
+    font-size: xx-large;
+    color: blueviolet;
+}
+
+body{
+    background-image: url("xfiles.jpg");
+    
+    background-repeat: no-repeat;
+    padding-left: 200px;
+    
+}
