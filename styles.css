@@ -6,9 +6,5 @@ h1{
 }
 
 body{
-    background-image: url("xfiles.jpg");
-    
-    background-repeat: no-repeat;
-    padding-left: 200px;
-    
+    background: linear-gradient(to right, white, turquoise);
 }
